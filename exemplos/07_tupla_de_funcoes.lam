@@ -1,0 +1,3 @@
+-- tuplas podem guardar funcoes
+let ops = (\x : Int -> x + 1, \x : Int -> x * 2) in
+  (ops.1 10, ops.2 10)

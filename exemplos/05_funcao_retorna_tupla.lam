@@ -1,0 +1,3 @@
+-- funcao que retorna dois resultados de uma vez: (soma, produto)
+let somaProd = \x : Int -> \y : Int -> (x + y, x * y) in
+  somaProd 3 4

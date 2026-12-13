@@ -1,0 +1,2 @@
+-- tupla de 3 elementos com tipos diferentes
+(1 + 2, true && false, 10 * 3)

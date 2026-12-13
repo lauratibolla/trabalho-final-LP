@@ -1,0 +1,2 @@
+-- ERRO DE TIPO: funcao espera (Int, Int) e recebe (Int, Bool)
+(\p : (Int, Int) -> p.1 + p.2) (1, true)

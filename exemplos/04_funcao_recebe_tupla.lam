@@ -1,0 +1,2 @@
+-- funcao que recebe um par e troca a ordem
+(\p : (Int, Bool) -> (p.2, p.1)) (42, false)
